@@ -1,27 +1,29 @@
 # 👋 Olá! Eu sou Patrick Vieira
 
-### 💻 Desenvolvedor em formação | SUA ÁREA
+### 💻 Engenheiro da computação e formação | Cybersecurity and Database
 
 ---
 
 ## 🌎 Conecte-se comigo
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU_INSTAGRAM)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
+[![Instagram] https://www.instagram.com/patriickvieiraa?bqrl=MXAxeDN6ZXRvZG90ag%3D%3D&utm_source=qr
+[![LinkedIn]
+https://www.linkedin.com/in/edson-patrick-vieira-b97037168
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-🎓 Estudante de SEU CURSO  
+🎓 Estudante de Engenharia da computação 
 💡 Apaixonado por tecnologia  
-🚀 Atualmente focado em SUAS TECNOLOGIAS
+🚀 Atualmente focado em Cybersecurity and Database 
 
 ---
 
 ## 🚀 Tecnologias que utilizo
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40" alt="SQL"/>
 
 ---
 
